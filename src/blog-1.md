@@ -1,4 +1,4 @@
-# Why is `any` a Type Safety Hole and `unknown` a Safer Choice in TypeScript?
+# Why is `any` labeled a "type safety hole," and why is `unknown` the safer choice for handling unpredictable data? Explain the concept of `type narrowing`.
 
 ## Introduction
 
