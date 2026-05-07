@@ -1,4 +1,4 @@
-# How Generics Help Build Reusable and Type-Safe Code in TypeScript
+# How do `Generics` allow you to build reusable components and functions that stay strictly typed regardless of the data structures passed in?
 
 ## Introduction
 
